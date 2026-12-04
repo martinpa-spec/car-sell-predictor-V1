@@ -5,6 +5,9 @@ cliente a partir de su edad y salario anual. La interfaz esta construida con
 Streamlit y utiliza un modelo de Random Forest entrenado con los datos del
 proyecto.
 
+En esta V1, la estimacion se limita a un unico modelo de automovil y utiliza
+variables del cliente como edad y salario anual.
+
 > La estimacion es orientativa y no debe utilizarse como unico criterio para
 > tomar decisiones comerciales.
 
